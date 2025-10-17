@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/res">
+        <file>gameBackground.png</file>
+    </qresource>
+</RCC>
